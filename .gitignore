@@ -1,0 +1,14 @@
+# Publish only the static sender and its documentation.
+*
+!/.gitignore
+!/README.md
+!/docs/
+!/docs/.nojekyll
+!/docs/index.html
+!/docs/assets/
+!/docs/assets/projector.svg
+!/docs/assets/sender.js
+!/docs/assets/cast.js
+!/docs/assets/style.css
+!/.github/
+!/.github/preview.png

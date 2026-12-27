@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" fill="none">
+ <defs>
+  <linearGradient id="side" x2="1" y2=".2"><stop stop-color="#8b9ebc"/><stop offset=".16" stop-color="#b6cae0"/><stop offset=".84" stop-color="#dce7fb"/><stop offset="1" stop-color="#fcfdff"/></linearGradient>
+  <linearGradient id="body" x2=".13" y2="1"><stop stop-color="#fff"/><stop offset=".38" stop-color="#f0f6ff"/><stop offset=".88" stop-color="#d8e2f6"/><stop offset="1" stop-color="#adbfda"/></linearGradient>
+  <linearGradient id="edge"><stop stop-color="#b7cde8"/><stop offset=".12" stop-color="#fff"/><stop offset=".85" stop-color="#f8fbff"/><stop offset="1" stop-color="#bbcee8"/></linearGradient>
+  <linearGradient id="rim" x2=".3" y2="1"><stop stop-color="#fafcff"/><stop offset=".25" stop-color="#8fa2c2"/><stop offset=".8" stop-color="#a8b5d2"/><stop offset="1" stop-color="#fff"/></linearGradient>
+  <radialGradient id="glass" cx=".55" cy=".42"><stop stop-color="#141934"/><stop offset=".47" stop-color="#242752"/><stop offset=".65" stop-color="#17344a"/><stop offset=".83" stop-color="#10182b"/><stop offset="1" stop-color="#414e78"/></radialGradient>
+  <radialGradient id="a"><stop stop-color="#bdffff" stop-opacity=".9"/><stop offset="1" stop-color="#88ceff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="b"><stop stop-color="#9298ff"/><stop offset="1" stop-color="#a050ff" stop-opacity="0"/></radialGradient>
+  <pattern id="dot" width="5.5" height="5.5" patternUnits="userSpaceOnUse"><circle cx="2" cy="2.5" r="1.65" fill="#fff"/><circle cx="2" cy="2" r="1.55" fill="#63779a"/></pattern>
+  <pattern id="grill" width="7" height="5" patternUnits="userSpaceOnUse"><rect width="4" height="5" fill="#202b43"/><path d="M4 0v5" stroke="#c9d7eb"/></pattern>
+  <filter id="blur" x="-50%" y="-200%" width="200%" height="500%"><feGaussianBlur stdDeviation="16"/></filter>
+  <filter id="soft" x="-40%" y="-100%" width="180%" height="300%"><feGaussianBlur stdDeviation="5"/></filter>
+ </defs>
+ <ellipse cx="293" cy="383" rx="180" ry="22" fill="#46609b" opacity=".37" filter="url(#blur)"/>
+ <ellipse cx="296" cy="378" rx="136" ry="9" fill="#243962" opacity=".44" filter="url(#soft)"/>
+ <path fill="#4d5974" d="M182 347h34v19q-14 7-34 0zm70 8h38v24q-19 8-38 0zm140-8h34v26q-17 8-34 0z"/>
+ <path fill="url(#side)" d="M128 122Q128 73 174 65L289 47Q331 41 374 54L437 77L266 378L158 354Q128 347 128 306Z"/>
+ <path fill="url(#edge)" d="M157 73Q166 66 181 64L306 44Q328 41 349 48L436 74Q461 82 459 111L218 98Q187 76 157 73Z"/>
+ <path fill="#a0aec9" d="M246 65q0-8 13-10l60-8q22-2 31 8l-73 15z"/>
+ <rect x="271" y="45" width="67" height="18" rx="8" transform="rotate(-6 271 45)" fill="url(#grill)"/>
+ <g transform="matrix(.86 .14 0 1 134 99)"><rect x="5" y="29" width="66" height="140" rx="26" fill="url(#grill)" opacity=".8"/>
+ <circle cx="38" cy="206" r="32" fill="url(#dot)"/></g>
+ <path d="M211 137Q210 89 251 85L419 72Q467 68 467 117V322Q467 367 425 370L266 378Q211 381 211 327Z" fill="url(#body)" stroke="url(#edge)" stroke-width="2"/>
+ <g transform="matrix(1 -.055 0 1 0 19)">
+ <rect x="234" y="263" width="211" height="92" rx="25" fill="url(#dot)"/>
+ <circle cx="340" cy="169" r="84" fill="url(#rim)"/>
+ <circle cx="340" cy="169" r="78" fill="#080e1e"/>
+ <circle cx="340" cy="169" r="73" stroke="#536179" stroke-width="1.4"/>
+ <circle cx="340" cy="169" r="65" stroke="#3f485a" stroke-width="2"/>
+ <circle cx="340" cy="169" r="59" fill="url(#glass)"/>
+ <circle cx="340" cy="169" r="40" stroke="#537eb5" stroke-opacity=".5"/>
+ <circle cx="340" cy="169" r="25" fill="#080d25" stroke="#344589" stroke-width="2"/>
+ <ellipse cx="318" cy="137" rx="34" ry="18" fill="url(#a)" transform="rotate(-35 318 137)"/>
+ <ellipse cx="368" cy="197" rx="32" ry="17" fill="url(#b)" transform="rotate(-36 368 197)"/>
+ <path d="M300 144q14-25 44-25" stroke="#b3f5ff" opacity=".65" stroke-width="2" stroke-linecap="round"/>
+ <ellipse cx="354" cy="177" rx="7" ry="4" fill="#9ef" opacity=".52"/>
+ <circle cx="329" cy="152" r="4" fill="#fff" opacity=".84"/>
+ <rect x="299" y="291" width="82" height="30" rx="8" fill="#ecf4ff" stroke="#c4d2ea"/>
+ <text x="340" y="311" fill="#435678" font-size="14" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">wanbo</text></g>
+</svg>

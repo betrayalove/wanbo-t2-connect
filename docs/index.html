@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="Показ вкладки или экрана со звуком на проекторе Wanbo через локальную сеть.">
+  <title>T2 Connect · Показ экрана</title>
+  <link rel="icon" href="assets/projector.svg">
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/cast.js"></script>
+  <script defer src="assets/sender.js"></script>
+</head>
+<body>
+<header>
+  <div class="brand"><span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="3"/><path d="M8 21h8m-4 0V8m-4 4 4-4 4 4"/></svg></span>T2 Connect</div>
+  <span id="status" role="status">Ожидание</span>
+</header>
+<main>
+  <section class="hero">
+    <div class="art">
+      <img src="assets/projector.svg" alt="Проектор Wanbo" width="600" height="440">
+      <video muted playsinline autoplay hidden></video>
+    </div>
+    <div class="content">
+      <span class="eyebrow" id="label">Wanbo T2 Max</span>
+      <h1 id="title">Показ экрана</h1>
+      <p id="hint">Откройте T2 Connect на проекторе. Введите адрес с его экрана в браузере компьютера и нажмите «Показать экран».</p>
+      <form hidden>
+        <label for="pin">Одноразовый код</label>
+        <input id="pin" inputmode="numeric" autocomplete="off" pattern="[0-9]{6}" maxlength="6" placeholder="000000" required>
+        <button id="pair">Подключиться <span aria-hidden="true">→</span></button>
+      </form>
+      <output id="code" hidden></output>
+      <div id="options" hidden>
+        <div class="row">
+          <select id="quality" aria-label="Качество">
+            <option value="720">720p · 30 кадр/с</option>
+            <option value="1080">1080p · 30 кадр/с</option>
+          </select>
+          <label class="switch"><input id="sound" type="checkbox" checked><i></i>Со звуком</label>
+        </div>
+        <button id="share">Выбрать источник</button>
+      </div>
+      <button id="stop" hidden>Остановить показ</button>
+      <button id="end" hidden>Отключиться</button>
+      <p id="notice" role="alert"></p>
+    </div>
+  </section>
+  <section class="guide" aria-label="Как подключиться">
+    <article><b>01</b><h2>Одна сеть</h2><p>Подключите компьютер и проектор к одной доверенной сети. Оставьте вкладку проектора открытой.</p></article>
+    <article><b>02</b><h2>Проверка кода</h2><p>Сравните обе части кода в этой вкладке и на проекторе. Если они совпадают, нажмите OK на пульте.</p></article>
+    <article><b>03</b><h2>Видео со звуком</h2><p>В Chrome на компьютере выберите вкладку с видео и включите передачу звука вкладки.</p></article>
+  </section>
+  <section id="stats" hidden aria-label="Статистика показа">
+    <div>Отправка<strong id="out">—</strong></div>
+    <div>Проектор<strong id="screen">—</strong></div>
+    <div>Аудиопакеты<strong id="audio">—</strong></div>
+  </section>
+</main>
+<footer><span>T2 Connect 1.1</span><span>Прямая передача по WebRTC</span></footer>
+</body></html>
